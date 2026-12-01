@@ -1,0 +1,16 @@
+Card 1 Front	Salmos 91:1 (RVR 1909)	El que habita al abrigo del Altísimo, morará bajo la sombra del Omnipotente.
+Card 1 Back	Salmos 91:2 (RVR 1909)	Diré yo á Jehová: Esperanza mía, y castillo mío; mi Dios, en él confiaré.
+Card 2 Front	Salmos 91:3 (RVR 1909)	Y él te librará del lazo del cazador: de la peste destruidora.
+Card 2 Back	Salmos 91:4 (RVR 1909)	Con sus plumas te cubrirá, y debajo de sus alas estarás seguro: escudo y adarga es su verdad.
+Card 3 Front	Salmos 91:5 (RVR 1909)	No tendrás temor de espanto nocturno, ni de saeta que vuele de día;
+Card 3 Back	Salmos 91:6 (RVR 1909)	Ni de pestilencia que ande en oscuridad, ni de mortandad que en medio del día destruya.
+Card 4 Front	Salmos 91:7 (RVR 1909)	Caerán á tu lado mil, y diez mil á tu diestra: mas á ti no llegará.
+Card 4 Back	Salmos 91:8 (RVR 1909)	Ciertamente con tus ojos mirarás, y verás la recompensa de los impíos.
+Card 5 Front	Salmos 91:9 (RVR 1909)	Porque tú has puesto á Jehová, que es mi esperanza, al Altísimo por tu habitación,
+Card 5 Back	Salmos 91:10 (RVR 1909)	No te sobrevendrá mal, ni plaga tocará tu morada.
+Card 6 Front	Salmos 91:11 (RVR 1909)	Pues que á sus ángeles mandará acerca de ti, que te guarden en todos tus caminos.
+Card 6 Back	Salmos 91:12 (RVR 1909)	En las manos te llevarán, porque tu pie no tropiece en piedra.
+Card 7 Front	Salmos 91:13 (RVR 1909)	Sobre el león y el basilisco pisarás; hollarás al cachorro del león y al dragón.
+Card 7 Back	Salmos 91:14 (RVR 1909)	Por cuanto en mí ha puesto su voluntad, yo también lo libraré: pondrélo en alto, por cuanto ha conocido mi nombre.
+Card 8 Front	Salmos 91:15 (RVR 1909)	Me invocará, y yo le responderé: con él estaré yo en la angustia: lo libraré, y le glorificaré.
+Card 8 Back	Salmos 91:16 (RVR 1909)	Saciarélo de larga vida, y mostraréle mi salud.
