@@ -10,7 +10,12 @@
   --max: 1040px;
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+  /* Cormorant Garamond defaults to oldstyle figures, so "Psalm 1" can look like "Psalm I". */
+  font-variant-numeric: lining-nums;
+  font-feature-settings: "lnum" 1;
+}
 body {
   margin: 0;
   font-family: "Lato", system-ui, -apple-system, Segoe UI, sans-serif;
@@ -22,6 +27,8 @@ h1, h2, h3, .brand-name, blockquote {
   font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
   color: var(--navy);
   font-weight: 600;
+  font-variant-numeric: lining-nums;
+  font-feature-settings: "lnum" 1;
 }
 a { color: var(--navy); }
 a:hover { color: var(--gold); }
