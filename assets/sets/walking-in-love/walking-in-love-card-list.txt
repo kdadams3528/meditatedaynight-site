@@ -1,20 +1,14 @@
-Card 1 Front	Luke 10:27	And he answering said, Thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy strength, and with all thy mind; and thy neighbour as thyself.
-Card 1 Back	1 John 2:5	But whoso keepeth his word, in him verily is the love of God perfected: hereby know we that we are in him.
-Card 2 Front	1 John 2:15	Love not the world, neither the things that are in the world. If any man love the world, the love of the Father is not in him.
-Card 2 Back	John 13:35	By this shall all men know that ye are my disciples, if ye have love one to another.
-Card 3 Front	John 15:12	This is my commandment, That ye love one another, as I have loved you.
-Card 3 Back	1 Peter 1:22	Seeing ye have purified your souls in obeying the truth through the Spirit unto unfeigned love of the brethren, see that ye love one another with a pure heart fervently:
-Card 4 Front	1 John 4:7	Beloved, let us love one another: for love is of God; and every one that loveth is born of God, and knoweth God.
-Card 4 Back	1 John 4:11	Beloved, if God so loved us, we ought also to love one another.
-Card 5 Front	1 John 3:11	For this is the message that ye heard from the beginning, that we should love one another.
-Card 5 Back	1 John 4:21	And this commandment have we from him, That he who loveth God love his brother also.
-Card 6 Front	Romans 12:9	Let love be without dissimulation. Abhor that which is evil; cleave to that which is good.
-Card 6 Back	Romans 12:10	Be kindly affectioned one to another with brotherly love; in honour preferring one another;
-Card 7 Front	Romans 13:8	Owe no man any thing, but to love one another: for he that loveth another hath fulfilled the law.
-Card 7 Back	Galatians 5:13	For, brethren, ye have been called unto liberty; only use not liberty for an occasion to the flesh, but by love serve one another.
-Card 8 Front	Romans 13:10	Love worketh no ill to his neighbour: therefore love is the fulfilling of the law.
-Card 8 Back	Galatians 5:6	For in Jesus Christ neither circumcision availeth any thing, nor uncircumcision; but faith which worketh by love.
-Card 9 Front	Galatians 5:14	For all the law is fulfilled in one word, even in this; Thou shalt love thy neighbour as thyself.
-Card 9 Back	Ephesians 4:2	With all lowliness and meekness, with longsuffering, forbearing one another in love;
-Card 10 Front	Luke 6:27	But I say unto you which hear, Love your enemies, do good to them which hate you,
-Card 10 Back	Proverbs 17:9	He that covereth a transgression seeketh love; but he that repeateth a matter separateth very friends.
+Card 1 Front	1 John 2:5	But whoso keepeth his word, in him verily is the love of God perfected: hereby know we that we are in him.
+Card 1 Back	John 13:35	By this shall all men know that ye are my disciples, if ye have love one to another.
+Card 2 Front	John 15:12	This is my commandment, That ye love one another, as I have loved you.
+Card 2 Back	1 John 4:7	Beloved, let us love one another: for love is of God; and every one that loveth is born of God, and knoweth God.
+Card 3 Front	Romans 12:9	Let love be without dissimulation. Abhor that which is evil; cleave to that which is good.
+Card 3 Back	Romans 12:10	Be kindly affectioned one to another with brotherly love; in honour preferring one another;
+Card 4 Front	Romans 13:8	Owe no man any thing, but to love one another: for he that loveth another hath fulfilled the law.
+Card 4 Back	Galatians 5:13	For, brethren, ye have been called unto liberty; only use not liberty for an occasion to the flesh, but by love serve one another.
+Card 5 Front	Romans 13:10	Love worketh no ill to his neighbour: therefore love is the fulfilling of the law.
+Card 5 Back	Galatians 5:6	For in Jesus Christ neither circumcision availeth any thing, nor uncircumcision; but faith which worketh by love.
+Card 6 Front	Galatians 5:14	For all the law is fulfilled in one word, even in this; Thou shalt love thy neighbour as thyself.
+Card 6 Back	Ephesians 4:2	With all lowliness and meekness, with longsuffering, forbearing one another in love;
+Card 7 Front	Luke 6:27	But I say unto you which hear, Love your enemies, do good to them which hate you,
+Card 7 Back	Proverbs 17:9	He that covereth a transgression seeketh love; but he that repeateth a matter separateth very friends.
