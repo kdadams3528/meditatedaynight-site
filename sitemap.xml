@@ -136,9 +136,13 @@
   </url>
   <url>
     <loc>https://meditatedaynight.com/sets.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://meditatedaynight.com/sets.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://meditatedaynight.com/es/sets.html"/>
+  </url>
+  <url>
+    <loc>https://meditatedaynight.com/sets/a-savior-is-born.html</loc>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://meditatedaynight.com/sets/ephesian-prayers.html</loc>
