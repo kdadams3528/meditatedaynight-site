@@ -116,3 +116,4 @@ footer .brand{color:#fff}footer .brand svg{fill:#fff}
 .social{display:flex;gap:14px;margin-top:16px}.social a{display:inline-flex;align-items:center;gap:6px}.social svg{width:18px;height:18px;fill:none;stroke:#dce7ef;stroke-width:1.8}
 .goal{margin:0 0 14px}.goal .bar{height:10px;border-radius:99px;background:var(--sand);overflow:hidden;margin-bottom:6px}.goal .bar i{display:block;height:100%;background:var(--gold)}.goal small{color:var(--muted)}
 .cap{font-size:.86rem;color:var(--muted);margin:10px 4px 0;line-height:1.5}
+.ph-img.natural{aspect-ratio:auto}
