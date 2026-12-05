@@ -1,0 +1,31 @@
+/* Video ad section on the home pages */
+.video-ad { padding: 28px 0 8px; text-align: center; }
+.video-ad h2 { margin-top: 0; }
+.video-ad .video-lead { max-width: 640px; margin: 0 auto 18px; color: var(--muted); }
+.video-ad .video-frame {
+  position: relative;
+  margin: 0 auto;
+  background: var(--navy);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 6px 22px rgba(15, 30, 61, .22);
+  width: 100%;
+  max-width: 960px;                 /* desktop landscape 16:9 */
+  aspect-ratio: 16 / 9;
+}
+.video-ad .video-frame[data-variant="tablet"] { max-width: 640px; aspect-ratio: 1 / 1; }
+.video-ad .video-frame[data-variant="phone"] {
+  aspect-ratio: 9 / 16;
+  width: min(100%, 420px, calc(80vh * 9 / 16));   /* never taller than ~80% of the screen */
+  width: min(100%, 420px, calc(80svh * 9 / 16));
+}
+.video-ad video { display: block; width: 100%; height: 100%; background: var(--navy); object-fit: contain; }
+.video-ad .video-sound {
+  position: absolute; top: 10px; right: 10px; z-index: 2;
+  background: var(--gold); color: var(--navy);
+  border: 0; border-radius: 999px; padding: 8px 16px;
+  font: inherit; font-weight: 700; font-size: .95rem; line-height: 1.2;
+  cursor: pointer; box-shadow: 0 2px 8px rgba(0, 0, 0, .35);
+}
+.video-ad .video-sound:hover, .video-ad .video-sound:focus-visible { background: #fff; outline: 2px solid var(--gold); }
+.video-ad noscript video { width: 100%; max-width: 640px; height: auto; }
