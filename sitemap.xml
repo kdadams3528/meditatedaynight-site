@@ -38,7 +38,7 @@
   </url>
   <url>
     <loc>https://meditatedaynight.com/es/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://meditatedaynight.com/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://meditatedaynight.com/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://meditatedaynight.com/"/>
@@ -57,7 +57,7 @@
   </url>
   <url>
     <loc>https://meditatedaynight.com/es/sets.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://meditatedaynight.com/sets.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://meditatedaynight.com/es/sets.html"/>
   </url>
@@ -78,6 +78,12 @@
     <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://meditatedaynight.com/sets/faith-hope-love.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://meditatedaynight.com/es/sets/fe-esperanza-y-amor.html"/>
+  </url>
+  <url>
+    <loc>https://meditatedaynight.com/es/sets/la-palabra-de-dios.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meditatedaynight.com/sets/the-word-of-god.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meditatedaynight.com/es/sets/la-palabra-de-dios.html"/>
   </url>
   <url>
     <loc>https://meditatedaynight.com/es/sets/fe.html</loc>
@@ -147,6 +153,8 @@
   <url>
     <loc>https://meditatedaynight.com/sets/the-word-of-god.html</loc>
     <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meditatedaynight.com/sets/the-word-of-god.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meditatedaynight.com/es/sets/la-palabra-de-dios.html"/>
   </url>
   <url>
     <loc>https://meditatedaynight.com/sets/ephesian-prayers.html</loc>
