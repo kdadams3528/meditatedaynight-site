@@ -1,0 +1,24 @@
+Card 1 Front	Matthew 24:35	Heaven and earth shall pass away, but my words shall not pass away.
+Card 1 Front	John 1:1	In the beginning was the Word, and the Word was with God, and the Word was God.
+Card 1 Back	John 1:14	And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.
+Card 2 Front	Hebrews 4:12	For the word of God is quick, and powerful, and sharper than any twoedged sword, piercing even to the dividing asunder of soul and spirit, and of the joints and marrow, and is a discerner of the thoughts and intents of the heart.
+Card 2 Back	Isaiah 55:11	So shall my word be that goeth forth out of my mouth: it shall not return unto me void, but it shall accomplish that which I please, and it shall prosper in the thing whereto I sent it.
+Card 3 Front	Matthew 4:4	But he answered and said, It is written, Man shall not live by bread alone, but by every word that proceedeth out of the mouth of God.
+Card 3 Back	John 6:63	It is the spirit that quickeneth; the flesh profiteth nothing: the words that I speak unto you, they are spirit, and they are life.
+Card 4 Front	1 Peter 2:2	As newborn babes, desire the sincere milk of the word, that ye may grow thereby:
+Card 4 Back	Romans 10:17	So then faith cometh by hearing, and hearing by the word of God.
+Card 4 Back	Psalm 107:20	He sent his word, and healed them, and delivered them from their destructions.
+Card 5 Front	James 1:21	Wherefore lay apart all filthiness and superfluity of naughtiness, and receive with meekness the engrafted word, which is able to save your souls.
+Card 5 Back	James 1:22	But be ye doers of the word, and not hearers only, deceiving your own selves.
+Card 5 Back	Psalm 119:11	Thy word have I hid in mine heart, that I might not sin against thee.
+Card 6 Front	Luke 11:28	But he said, Yea rather, blessed are they that hear the word of God, and keep it.
+Card 6 Back	1 John 2:5	But whoso keepeth his word, in him verily is the love of God perfected: hereby know we that we are in him.
+Card 7 Front	John 15:3	Now ye are clean through the word which I have spoken unto you.
+Card 7 Front	John 17:17	Sanctify them through thy truth: thy word is truth.
+Card 7 Back	John 15:7	If ye abide in me, and my words abide in you, ye shall ask what ye will, and it shall be done unto you.
+Card 8 Front	2 Timothy 2:15	Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth.
+Card 8 Back	2 Timothy 3:16	All scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness:
+Card 9 Front	Psalm 119:105	Thy word is a lamp unto my feet, and a light unto my path.
+Card 9 Front	Psalm 119:140	Thy word is very pure: therefore thy servant loveth it.
+Card 9 Back	Psalm 119:162	I rejoice at thy word, as one that findeth great spoil.
+Card 9 Back	Psalm 119:165	Great peace have they which love thy law: and nothing shall offend them.
