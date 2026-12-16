@@ -109,13 +109,15 @@ nav a:focus-visible {
 
 /* Shop on Etsy / Shop on eBay — stand out in the navy header */
 nav a.nav-etsy,
-nav a.nav-ebay {
+nav a.nav-ebay,
+nav a.nav-amazon {
   background: var(--gold);
   color: var(--navy) !important;
   box-shadow: none;
 }
 nav a.nav-etsy:hover,
-nav a.nav-ebay:hover {
+nav a.nav-ebay:hover,
+nav a.nav-amazon:hover {
   background: #b08d3c;
   color: var(--navy) !important;
 }
@@ -525,3 +527,6 @@ nav a.nav-lang:hover { border-color: var(--gold); }
 @media (max-width:700px){.wallet-hero,.wallet-feature{grid-template-columns:1fr;gap:14px}}
 /* keep the nav compact on desktop; Etsy + eBay shop links may wrap together (2026-12-02) */
 @media (min-width: 981px){nav{gap:6px 6px}nav a{padding:10px 9px;font-size:1.05rem}}
+/* Amazon shop link added: slightly tighter nav spacing, and a wider header bar, so the shop links stay on one row on desktop */
+@media (min-width: 981px){nav{gap:6px 4px}nav a{padding:10px 5px}}
+@media (min-width: 761px){header .bar{max-width:1180px}}
