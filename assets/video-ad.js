@@ -10,8 +10,8 @@
   if (mq && mq('(max-width: 600px)').matches) variant = 'phone';
   else if (mq && mq('(max-width: 1024px)').matches) variant = 'tablet';
   frame.setAttribute('data-variant', variant);
-  video.setAttribute('poster', base + 'mdn-ad-' + variant + '-poster.jpg');
-  video.setAttribute('src', base + 'mdn-ad-' + variant + '.mp4');
+  video.setAttribute('poster', base + 'mdn-ad-' + variant + '-poster.jpg?v=20261216f');
+  video.setAttribute('src', base + 'mdn-ad-' + variant + '.mp4?v=20261216f');
   video.setAttribute('data-loaded-variant', variant);
 
   var reduce = mq && mq('(prefers-reduced-motion: reduce)').matches;
