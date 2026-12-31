@@ -159,3 +159,55 @@ main.wrap:has(> .book-hero) {max-width:1120px;}
  .book-pair {max-width:250px;}
  #book h1 {font-size:2.3rem;}
 }
+
+/* Read a Sample — English and Spanish book pages */
+#read-a-sample,#leer-una-muestra {scroll-margin-top:88px;}
+.book-sample > h2,.book-sample > p,.book-sample-top,.book-sample-text,.book-sample-cta {
+ max-width:820px;
+ margin-left:auto;
+ margin-right:auto;
+}
+.book-sample-top {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px 20px;margin-bottom:22px;color:var(--muted);}
+.book-sample-top p {margin:0;}
+.book-sample-download {font-size:.92rem;margin:0;text-align:center;}
+.book-sample-text {
+ background:var(--white);
+ border:1px solid var(--line);
+ border-top:4px solid var(--gold);
+ padding:44px 56px;
+ font-size:1.08rem;
+ line-height:1.8;
+ overflow-wrap:break-word;
+}
+.book-sample-text p {margin:0 0 1.1em;}
+.book-sample-text h3 {font-size:clamp(1.8rem,3.5vw,2.3rem);line-height:1.12;margin:0 0 24px;}
+.book-sample-text h4 {font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;color:var(--navy);font-size:1.5rem;font-weight:600;line-height:1.2;margin:34px 0 14px;}
+.book-sample-text .book-sample-part {
+ color:var(--navy);
+ font-size:.85rem;
+ font-weight:700;
+ letter-spacing:.1em;
+ text-transform:uppercase;
+ border-top:1px solid var(--line);
+ margin:42px 0 12px;
+ padding-top:32px;
+}
+.book-sample-text blockquote {background:var(--paper);font-size:1.32rem;line-height:1.4;margin:24px 0;padding:16px 22px;}
+.book-sample-text blockquote p:last-child {margin-bottom:0;}
+.book-sample-text ol {padding-left:1.5em;margin:0 0 1.1em;}
+.book-sample-text li {margin-bottom:.7em;}
+.book-sample-text .book-sample-end {margin:32px 0 0;padding-top:22px;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:.95rem;}
+.book-sample-cta {background:var(--navy);color:var(--white);padding:34px 28px;text-align:center;border-bottom:4px solid var(--gold);}
+.book-sample-cta h3 {color:var(--white);font-size:2rem;line-height:1.15;margin-bottom:12px;}
+.book-sample-cta p {margin-bottom:20px;}
+.book-sample-cta .book-buys {justify-content:center;margin:0 0 0 0;}
+.book-sample-buy {font-weight:700;margin:0;text-align:center;line-height:1.35;}
+.book-sample-cta a:focus-visible {outline:3px solid var(--white);outline-offset:3px;}
+@media (max-width:800px) {
+ .book-sample-text {padding:28px 20px;font-size:1rem;line-height:1.75;}
+ .book-sample-text blockquote {font-size:1.2rem;padding:12px 16px;}
+ .book-sample-top {grid-template-columns:1fr;align-items:stretch;}
+ #read-a-sample,#leer-una-muestra {scroll-margin-top:68px;}
+ .book-sample-cta {padding:28px 18px;}
+ .book-sample-cta .book-buys {flex-direction:column;align-items:stretch;}
+}
